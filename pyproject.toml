@@ -6,8 +6,13 @@ build-backend = "setuptools.build_meta"
 name = "bmwscan-platform"
 version = "0.1.0"
 description = "Modular BMW diagnostics, logging, and desktop platform"
+readme = "README.md"
 requires-python = ">=3.10"
 dependencies = []
+
+[project.urls]
+Repository = "https://github.com/coledetrick/bmwscan-platform"
+Issues = "https://github.com/coledetrick/bmwscan-platform/issues"
 
 [project.optional-dependencies]
 desktop = ["PySide6>=6.7"]

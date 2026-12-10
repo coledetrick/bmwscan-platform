@@ -49,3 +49,10 @@ class SqliteSessionRepository(SessionRepository):
                 FROM recording_sessions ORDER BY started_at DESC LIMIT ?
             """, (limit,)).fetchall()
         return [dict(row) for row in rows]
+
+    def load_payload(self, session_id: str) -> str | None:
+        with self._connect() as conn:
+            row = conn.execute(
+                "SELECT payload FROM recording_sessions WHERE id = ?", (session_id,)
+            ).fetchone()
+        return str(row["payload"]) if row is not None else None

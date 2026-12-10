@@ -32,3 +32,7 @@ class SessionRepository(ABC):
     @abstractmethod
     def list_sessions(self, limit: int = 100) -> list[dict[str, str | int | None]]:
         """Return newest sessions first."""
+
+    @abstractmethod
+    def load_payload(self, session_id: str) -> str | None:
+        """Return the original portable JSON payload, or None when it is absent."""

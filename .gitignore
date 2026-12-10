@@ -13,4 +13,10 @@ BMWScan Platform/
 # Tooling output
 .pytest_cache/
 .coverage
+.coverage.*
 htmlcov/
+.mypy_cache/
+.ruff_cache/
+*.pytype/
+dist/
+build/

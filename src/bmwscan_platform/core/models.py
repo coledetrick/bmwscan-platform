@@ -95,6 +95,7 @@ class RecordingSession:
             "profile_key": self.profile_key,
             "vehicle_id": self.vehicle_id,
             "source": self.source,
+            "notes": self.notes,
             "started_at": self.started_at.isoformat(),
             "ended_at": self.ended_at.isoformat() if self.ended_at else None,
             "sample_count": len(self.samples),

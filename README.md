@@ -16,6 +16,12 @@ The platform is designed to run from replay fixtures and simulated backends. MS4
 starts in discovery mode: it may record what the vehicle reports, but cannot present guessed
 signals or execute actuations as verified.
 
+See the [feature roadmap](docs/roadmap.md) for planned offline, live-logging, vehicle-profile,
+desktop, and optional cloud work.
+
+See the [vehicle validation plan](docs/vehicle-validation-plan.md) for the offline milestones
+and read-only evidence required before enabling connected-car capabilities.
+
 ## Run it during development
 
 Every code change is picked up when you stop and re-run the app; editable installation
@@ -52,7 +58,7 @@ Keep a Windows-side checkout (recommended) and run in PowerShell:
 ```
 
 For day-to-day work, use Git and clone the project under a Windows path such as
-`C:\Users\cd\Documents\BMWScan Platform`. This avoids editing/running a Windows app across
+`C:\Users\<you>\Documents\BMWScan Platform`. This avoids editing/running a Windows app across
 the WSL filesystem boundary and makes future updates a simple `git pull` followed by
 `Run-Windows.ps1`.
 
